@@ -1,0 +1,196 @@
+/* /public/assets/css/style.css */
+
+/* ====================================
+   1. COLOR PALETTE & TYPOGRAPHY
+   ==================================== */
+:root {
+    /* Primary Color: Dark Green (often used by academic institutions) */
+    --primary-color: #004d40; /* Deep Teal/Dark Green */
+    /* Secondary Color: A clean accent blue/teal for buttons and links */
+    --secondary-color: #007bff; /* Standard Bootstrap Blue for contrast */
+    /* Accent Color: Light Gold/Yellow for highlights/success */
+    --accent-color: #ffc107; 
+    /* Backgrounds */
+    --bg-light: #f8f9fa;
+    --bg-page: #f4f7f6;
+    /* Text */
+    --text-dark: #343a40;
+    --text-light: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-dark);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+a {
+    color: var(--secondary-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--primary-color);
+}
+
+
+/* ====================================
+   2. NAVBAR & HEADER
+   ==================================== */
+.navbar {
+    background-color: var(--primary-color) !important;
+    border-bottom: 4px solid var(--accent-color);
+}
+
+.navbar-brand {
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.nav-link {
+    color: var(--text-light) !important;
+    border-radius: 5px;
+    padding: 8px 15px;
+    margin-left: 5px;
+    transition: background-color 0.3s;
+}
+
+.nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Specific button styling */
+.navbar .btn-sm {
+    padding: 5px 12px;
+    font-size: 0.9rem;
+}
+.navbar .btn-outline-light {
+    border-color: rgba(255, 255, 255, 0.4);
+    color: var(--text-light);
+}
+
+
+/* ====================================
+   3. COMPONENTS (Cards, Buttons, Forms)
+   ==================================== */
+
+/* General Buttons */
+.btn-primary {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    transition: background-color 0.3s, transform 0.1s;
+}
+.btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+    transform: translateY(-1px);
+}
+.btn-success {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+.btn-success:hover {
+    background-color: #00332c;
+    border-color: #00332c;
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08); /* Soft shadow for depth */
+    transition: box-shadow 0.3s ease;
+}
+.card:hover {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Job List Card Specific */
+.card-footer a {
+    font-weight: 600;
+}
+.card-title {
+    color: var(--primary-color);
+    font-size: 1.3rem;
+    margin-bottom: 0.25rem;
+}
+.card-subtitle {
+    color: #6c757d !important;
+    font-size: 0.9rem;
+}
+
+
+/* ====================================
+   4. DASHBOARDS & TABLES
+   ==================================== */
+
+/* Dashboard Cards */
+.bg-primary { background-color: var(--secondary-color) !important; }
+.bg-success { background-color: var(--primary-color) !important; }
+
+/* Dashboard Footer links */
+.card-footer a.text-white {
+    opacity: 0.9;
+    transition: opacity 0.3s;
+}
+.card-footer a.text-white:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+/* Status Badges */
+.badge {
+    font-weight: 600;
+    padding: 0.5em 0.8em;
+    border-radius: 50px;
+}
+.badge.bg-info {
+    background-color: var(--accent-color) !important;
+    color: var(--text-dark) !important;
+}
+
+/* Table Enhancements */
+.table thead th {
+    background-color: var(--bg-light);
+    color: var(--primary-color);
+    font-weight: 700;
+    border-bottom: 2px solid var(--secondary-color);
+}
+.table-hover tbody tr:hover {
+    background-color: rgba(0, 77, 64, 0.05); /* Light hover effect from primary color */
+}
+
+
+/* ====================================
+   5. UTILITIES & FOOTER
+   ==================================== */
+.lead {
+    color: #5a6268;
+}
+
+.footer {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    border-top: 2px solid var(--accent-color);
+}
+
+/* Highlight important information (like the screening box) */
+.alert-warning {
+    border-left: 5px solid var(--accent-color);
+}
+
+.p-3.bg-light.border.rounded {
+    background-color: #ffffff !important;
+    border-color: #e9ecef !important;
+    white-space: pre-wrap;
+    /* Custom scrollbar for resume text area */
+    max-height: 400px;
+    overflow-y: auto;
+    border-left: 3px solid var(--secondary-color) !important;
+}
